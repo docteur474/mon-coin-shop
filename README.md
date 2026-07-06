@@ -29,5 +29,5 @@ docker compose up -d
 ## 📧 للتواصل والعمل الحر (Contact Me)
 أنا مهندس DevOps متخصص في أتمتة البنى التحتية وحوسبة المشاريع باستخدام Docker و Git. إذا كنت بحاجة لتهيئة سيرفراتك أو أتمتة مشاريعك، يسعدني تواصلك معي:
 * **GitHub:** [docteur474](https://github.com)
-* **Email:** [اكتب إيميلك هنا]
+* **Email:** touihriahmed48@gmail.com
 
